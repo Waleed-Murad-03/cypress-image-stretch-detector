@@ -1,0 +1,33 @@
+{
+  "name": "cypress-image-stretch-detector",
+  "version": "1.0.3",
+  "description": "Cypress command to assert images are not visually stretched (threshold fixed at 0).",
+  "license": "MIT",
+  "author": "Waleed",
+  "keywords": [
+    "cypress",
+    "testing",
+    "visual",
+    "images",
+    "plugin",
+    "typescript"
+  ],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "sideEffects": true,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rimraf dist",
+    "prepublishOnly": "npm run clean && npm run build"
+  },
+  "peerDependencies": {
+    "cypress": ">=12"
+  },
+  "devDependencies": {
+    "rimraf": "^6.0.1",
+    "typescript": "^5.5.4"
+  }
+}
