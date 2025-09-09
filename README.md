@@ -118,3 +118,8 @@ registerImageStretchCommand();
 ```
 
 > The plugin augments `Cypress.Chainable` types automatically (via the package’s bundled `index.d.ts`), so `cy.checkImageNotStretched()` is fully typed.
+
+## Source Code
+
+You can view the full source code here:  
+[GitHub Repository](https://github.com/Waleed-Murad-03/cypress-image-stretch-detector)

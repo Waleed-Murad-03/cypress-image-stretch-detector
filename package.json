@@ -1,6 +1,6 @@
 {
   "name": "cypress-image-stretch-detector",
-  "version": "1.0.4",
+  "version": "1.0.3",
   "description": "Cypress command to assert images are not visually stretched (threshold fixed at 0).",
   "license": "MIT",
   "author": "Waleed",
@@ -29,13 +29,5 @@
   "devDependencies": {
     "rimraf": "^6.0.1",
     "typescript": "^5.5.4"
-  },
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/Waleed-Murad-03/cypress-image-stretch-detector.git"
-  },
-  "homepage": "https://github.com/Waleed-Murad-03/cypress-image-stretch-detector#readme",
-  "bugs": {
-    "url": "https://github.com/Waleed-Murad-03/cypress-image-stretch-detector/issues"
   }
 }
